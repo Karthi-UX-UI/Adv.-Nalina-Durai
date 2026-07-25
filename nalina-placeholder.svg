@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Advocate portrait placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B3D2E"/>
+      <stop offset="100%" stop-color="#14513F"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" rx="28" fill="url(#bgGrad)"/>
+  <circle cx="300" cy="270" r="110" fill="#FAFBFC" fill-opacity="0.08"/>
+  <path d="M170 620C170 500 220 430 300 430C380 430 430 500 430 620" fill="#FAFBFC" fill-opacity="0.08"/>
+  <line x1="230" y1="150" x2="370" y2="150" stroke="#C9A66B" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M200 150C200 158 210 165 230 165C250 165 260 158 260 150" stroke="#C9A66B" stroke-width="1.6" fill="none" opacity="0.7"/>
+  <path d="M340 150C340 158 350 165 370 165C390 165 400 158 400 150" stroke="#C9A66B" stroke-width="1.6" fill="none" opacity="0.7"/>
+  <line x1="300" y1="150" x2="300" y2="175" stroke="#C9A66B" stroke-width="1.6" opacity="0.7"/>
+</svg>
